@@ -1,0 +1,14 @@
+===================== test session starts =====================
+platform win32 -- Python 3.14.6, pytest-9.2.0
+collected 8 items
+
+tests/test_algorithms.py::test_high_risk PASSED
+tests/test_algorithms.py::test_moderate_risk PASSED
+tests/test_algorithms.py::test_low_risk PASSED
+tests/test_algorithms.py::test_reduced_speed PASSED
+tests/test_algorithms.py::test_wet_stopping_distance PASSED
+tests/test_algorithms.py::test_weather_advisory PASSED
+tests/test_algorithms.py::test_high_speed_stopping_distance PASSED
+tests/test_algorithms.py::test_zero_available_distance PASSED
+
+===================== 8 passed in 0.11s =====================
